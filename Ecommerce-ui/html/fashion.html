@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Fashion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-md sticky top-0 z-50"></nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-64 bg-gradient-to-r from-pink-500 to-purple-600 overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative container mx-auto px-4 h-full flex items-center">
+            <div class="text-white max-w-lg">
+                <h1 class="text-4xl font-bold mb-4 animate-fade-in">Fashion & Apparel</h1>
+                <p class="text-xl mb-6 animate-slide-up">Discover the latest trends in clothing, footwear, and accessories</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="py-6 bg-white shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap gap-4 items-center justify-between">
+                <div class="flex flex-wrap gap-2">
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="all">All</button>
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="men">Men</button>
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="women">Women</button>
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="kids">Kids</button>
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="footwear">Footwear</button>
+                    <button class="filter-btn px-4 py-2 bg-gray-200 rounded-full hover:bg-gray-300 transition-colors" data-category="accessories">Accessories</button>
+                </div>
+                <div class="flex items-center gap-2">
+                    <label for="sort" class="text-sm font-medium">Sort by:</label>
+                    <select id="sort" class="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name</option>
+                        <option value="discount">Discount</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-12 container mx-auto px-4">
+        <div id="fashion-products" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            <!-- Products will be dynamically inserted here -->
+        </div>
+        
+        <!-- Load More Button -->
+        <div class="text-center mt-12">
+            <button id="load-more" class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+                Load More Products
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-800 text-white py-8"></footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-full transition-transform duration-300 z-50">
+        <div class="flex items-center">
+            <i class="fas fa-check-circle mr-2"></i>
+            <span id="toast-message">Product added to cart!</span>
+        </div>
+    </div>
+
+    <!-- Image Preview Modal -->
+    <div id="image-modal" class="fixed inset-0 bg-black bg-opacity-75 z-50 flex items-center justify-center hidden">
+        <div class="relative max-w-4xl max-h-full p-4">
+            <button id="close-modal" class="absolute top-4 right-4 text-white text-3xl hover:text-gray-300">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="modal-image" src="" alt="Product Image" class="max-w-full max-h-full">
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

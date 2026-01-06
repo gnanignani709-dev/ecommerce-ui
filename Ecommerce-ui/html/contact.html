@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Contact Us</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav id="navbar" class="bg-white shadow-md sticky top-0 z-50"></nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-64 bg-gradient-to-r from-red-500 to-pink-600 overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative container mx-auto px-4 h-full flex items-center">
+            <div class="text-white max-w-lg">
+                <h1 class="text-4xl font-bold mb-4 animate-fade-in">Contact Us</h1>
+                <p class="text-xl mb-6 animate-slide-up">We're here to help and answer any question you might have</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-12 container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow">
+                <div class="text-4xl text-blue-500 mb-4">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Our Address</h3>
+                <p class="text-gray-600">123 ShopEasy Street, Commercial Area, New Delhi, 110001, India</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow">
+                <div class="text-4xl text-green-500 mb-4">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Call Us</h3>
+                <p class="text-gray-600">Mon-Fri: 9am-6pm<br>Sat: 10am-4pm<br>+91 98765 43210</p>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-6 text-center hover:shadow-xl transition-shadow">
+                <div class="text-4xl text-purple-500 mb-4">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Email Us</h3>
+                <p class="text-gray-600">support@shopeasy.com<br>info@shopeasy.com</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="bg-white rounded-lg shadow-md p-8 max-w-3xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-center">Send Us a Message</h2>
+            <form id="contact-form" class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                        <input type="text" id="name" name="name" required
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                        <input type="email" id="email" name="email" required
+                               class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                </div>
+                <div>
+                    <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                    <input type="text" id="subject" name="subject" required
+                           class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                    <textarea id="message" name="message" rows="5" required
+                              class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-2xl font-bold mb-6 text-center">Find Us on Map</h2>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden h-96">
+                <!-- This would normally be a map iframe, but we'll use a placeholder -->
+                <div class="w-full h-full flex items-center justify-center bg-gray-200">
+                    <div class="text-center">
+                        <div class="text-6xl text-gray-400 mb-4">
+                            <i class="fas fa-map"></i>
+                        </div>
+                        <p class="text-gray-600">Interactive Map Would Be Here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-12 container mx-auto px-4">
+        <h2 class="text-2xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-white rounded-lg shadow-md mb-4">
+                <button class="faq-question w-full text-left p-6 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold">How can I track my order?</span>
+                    <i class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                </button>
+                <div class="faq-answer hidden px-6 pb-6">
+                    <p class="text-gray-600">Once your order is shipped, you will receive a tracking number via email. You can use this number on our website or the courier's website to track your order.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md mb-4">
+                <button class="faq-question w-full text-left p-6 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold">What is your return policy?</span>
+                    <i class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                </button>
+                <div class="faq-answer hidden px-6 pb-6">
+                    <p class="text-gray-600">We offer a 30-day return policy for most items. Products must be in their original condition with all tags attached. Some items may have different return policies.</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md mb-4">
+                <button class="faq-question w-full text-left p-6 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold">How do I cancel an order?</span>
+                    <i class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                </button>
+                <div class="faq-answer hidden px-6 pb-6">
+                    <p class="text-gray-600">You can cancel your order within 24 hours of placing it. Log in to your account, go to "My Orders", select the order you want to cancel, and click on "Cancel Order".</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md mb-4">
+                <button class="faq-question w-full text-left p-6 flex justify-between items-center focus:outline-none">
+                    <span class="font-semibold">Do you offer international shipping?</span>
+                    <i class="fas fa-chevron-down text-gray-500 transition-transform"></i>
+                </button>
+                <div class="faq-answer hidden px-6 pb-6">
+                    <p class="text-gray-600">Currently, we only ship within India. We are working on expanding our services to international markets and will update our website as soon as international shipping is available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-800 text-white py-8"></footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-full transition-transform duration-300 z-50">
+        <div class="flex items-center">
+            <i class="fas fa-check-circle mr-2"></i>
+            <span id="toast-message">Message sent successfully!</span>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
